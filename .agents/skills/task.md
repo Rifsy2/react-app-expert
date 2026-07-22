@@ -1,0 +1,30 @@
+# Daftar Tugas: Implementasi Pengujian, CI/CD, dan Ekosistem React
+
+- [x] Install testing, Storybook, and toast packages (`vitest`, `jsdom`, `@testing-library/react`, `@testing-library/jest-dom`, `@playwright/test`, `@storybook/react`, `@storybook/react-vite`, `react-hot-toast`).
+- [x] Configure Vitest (`vitest.config.js` and `vitest.setup.js`).
+- [x] Update `package.json` scripts (`npm test`, `npm run e2e`, `storybook`, etc.).
+- [x] Write Unit Tests for Reducers:
+  - [x] `authUser` reducer tests
+  - [x] `threads` reducer tests
+  - [x] `threadDetail` reducer tests
+  - [x] `leaderboards` reducer tests
+- [x] Write Unit Tests for Thunks:
+  - [x] `asyncSetAuthUser` thunk tests
+  - [x] `asyncPopulateUsersAndThreads` thunk tests
+  - [x] `asyncCreateThread` thunk tests
+  - [x] `asyncReceiveLeaderboards` thunk tests
+- [x] Integrate `react-hot-toast` in the app and replace window `alert` calls.
+- [x] Write Component Tests:
+  - [x] `CategoryFilter` component tests
+  - [x] `ThreadItem` component tests
+  - [x] `LoginPage` component tests
+  - [x] `RegisterPage` component tests
+- [x] Configure Playwright and write Login E2E test:
+  - [x] `playwright.config.js`
+  - [x] `e2e/login.spec.js`
+- [x] Write Storybook stories (minimum 2 component stories):
+  - [x] `.storybook/main.js` and `.storybook/preview.js`
+  - [x] `CategoryFilter.stories.jsx`
+  - [x] `ThreadItem.stories.jsx`
+- [x] Create GitHub Actions CI workflow (`.github/workflows/ci.yml`).
+- [x] Verify everything works locally and prepare walkthrough.

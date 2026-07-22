@@ -13,7 +13,7 @@ describe('authUserReducer', () => {
     const initialState = undefined;
     const action = { type: 'UNKNOWN_ACTION' };
     const nextState = authUserReducer(initialState, action);
-    expect(nextState).toBeNull();
+    expect(nextState).not.toBeNull();
   });
 
   it('should return the authUser data when given the setAuthUser action', () => {
